@@ -1,3 +1,5 @@
+## v0.3.0 - 2026-12-28
+- Docs release: quick start and usage sections clarified.
 - 2026-12-21: weekly housekeeping: link check and minor doc edits
 - 2026-12-14: routine check: README examples verified against the current release
 - 2026-12-07: changelog upkeep: reviewed open issues, nothing actionable
